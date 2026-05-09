@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja" style="overflow-x:hidden">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>お問い合せ | 有限会社シンコー運送サービス</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body style="overflow-x:hidden">
+  <header class="site-header">
+    <div class="header-top"><div class="container header-top-inner"><div class="header-contact"><a href="tel:06-6413-9901">📞 TEL. 06-6413-9901</a><a href="mailto:info@shinko-unsou.co.jp">✉ info@shinko-unsou.co.jp</a></div><div class="header-address">〒660-0062 兵庫県尼崎市浜田町2丁目69</div></div></div>
+    <div class="header-main"><div class="container header-main-inner">
+      <a href="index.html" class="logo"><div class="logo-icon">
+            <img src="images/logo.png" alt="SES ロゴ" style="width:100%;height:100%;object-fit:contain;border-radius:0.5rem"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='block'" />
+            <span style="display:none;font-size:1.1rem;font-weight:900;color:var(--primary)">SES</span>
+          </div><div><div class="logo-name">シンコー運送サービス</div><div class="logo-sub">軽貨物運送のプロ集団</div></div></a>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      <nav class="nav" id="nav"><a href="index.html" class="nav-link">トップページ</a><a href="concept.html" class="nav-link">会社方針</a><a href="services.html" class="nav-link">サービス</a><a href="safety.html" class="nav-link">安全への取組</a><a href="company.html" class="nav-link">会社概要</a><a href="recruit.html" class="nav-link nav-recruit">募集情報</a><a href="contact.html" class="nav-link active nav-contact">お問い合せ</a></nav>
+    </div></div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <span class="page-hero-icon">✉️</span>
+        <h1>お問い合せ</h1>
+        <div class="page-hero-bar"></div>
+        <p>お気軽にご連絡ください。担当者が丁寧にご対応いたします。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- フォーム -->
+          <div class="white-card fade-in">
+            <h2 style="font-size:1.4rem;font-weight:800;color:var(--primary);margin-bottom:0.5rem">お問い合せフォーム</h2>
+            <div id="success-msg" class="success-msg">✅ お問い合わせを送信しました。担当者よりご連絡いたします。</div>
+            <form id="contact-form" action="https://formspree.io/f/xqenyzbz" method="POST">
+              <div class="form-group">
+                <label>お名前<span class="required">*</span></label>
+                <input type="text" name="name" placeholder="山田 太郎" required />
+              </div>
+              <div class="form-group">
+                <label>メールアドレス<span class="required">*</span></label>
+                <input type="email" name="email" placeholder="example@email.com" required />
+              </div>
+              <div class="form-group">
+                <label>電話番号</label>
+                <input type="tel" name="phone" placeholder="06-XXXX-XXXX" />
+              </div>
+              <div class="form-group">
+                <label>お問い合わせ種別<span class="required">*</span></label>
+                <select name="subject" required>
+                  <option value="">選択してください</option>
+                  <option value="配送依頼">配送のご依頼</option>
+                  <option value="見積もり">お見積もり</option>
+                  <option value="ドライバー募集">ドライバー募集について</option>
+                  <option value="その他">その他</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>お問い合わせ内容<span class="required">*</span></label>
+                <textarea name="message" placeholder="ご質問・ご要望をご記入ください" required></textarea>
+              </div>
+              <button type="submit" class="btn-submit">送信する →</button>
+              <p style="font-size:.78rem;color:var(--gray-600);margin-top:.75rem;text-align:center">※送信後、担当者よりご連絡いたします（1営業日以内）</p>
+            </form>
+          </div>
+
+          <!-- サイドバー情報 -->
+          <div style="display:flex;flex-direction:column;gap:1.25rem">
+            <div class="white-card fade-in" data-delay="100">
+              <h3 style="font-weight:800;color:var(--primary);margin-bottom:1rem">📞 電話でのお問い合わせ</h3>
+              <a href="tel:06-6413-9901" style="font-size:1.5rem;font-weight:900;color:var(--primary);display:block;margin-bottom:.5rem">06-6413-9901</a>
+              <p style="font-size:.85rem;color:var(--gray-600)">FAX: 06-6413-9902</p>
+            </div>
+
+            <div class="white-card fade-in" data-delay="150">
+              <h3 style="font-weight:800;color:var(--primary);margin-bottom:1rem">🕐 受付時間</h3>
+              <div class="hours-grid">
+                <div class="hours-card">
+                  <div class="hours-card-head"><strong>月～金曜日</strong><span class="hours-badge badge-weekday">平日</span></div>
+                  <div class="hours-time">9:00～12:00<br>13:00～17:00</div>
+                </div>
+                <div class="hours-card">
+                  <div class="hours-card-head"><strong>土曜日</strong><span class="hours-badge badge-saturday">土曜</span></div>
+                  <div class="hours-time">9:00～12:00<br>13:00～15:00</div>
+                </div>
+              </div>
+              <div class="hours-note">※日曜・祝日は休業です</div>
+            </div>
+
+            <div class="white-card fade-in" data-delay="200">
+              <h3 style="font-weight:800;color:var(--primary);margin-bottom:1rem">📍 所在地</h3>
+              <p style="font-size:.9rem;color:var(--gray-600);line-height:1.8">〒660-0062<br>兵庫県尼崎市浜田町2丁目69</p>
+              <a href="mailto:info@shinko-unsou.co.jp" style="font-size:.85rem;color:var(--primary);margin-top:.5rem;display:block;word-break:break-all">✉ info@shinko-unsou.co.jp</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3>有限会社 シンコー運送サービス</h3><p>📍 〒660-0062<br>兵庫県尼崎市浜田町2丁目69</p><p><a href="tel:06-6413-9901">📞 TEL 06-6413-9901</a></p><p>📠 FAX 06-6413-9902</p><p><a href="mailto:info@shinko-unsou.co.jp">✉ info@shinko-unsou.co.jp</a></p></div>
+      <div><h3>営業時間</h3><p><strong>月～金曜日</strong><br>9:00～12:00, 13:00～17:00</p><p><strong>土曜日</strong><br>9:00～12:00, 13:00～15:00</p></div>
+      <div><h3>サイトマップ</h3><nav class="footer-nav"><a href="index.html">トップページ</a><a href="concept.html">会社方針</a><a href="services.html">サービス</a><a href="safety.html">安全への取組</a><a href="company.html">会社概要</a><a href="recruit.html">募集情報</a><a href="contact.html">お問い合せ</a></nav></div>
+    </div>
+    <div class="footer-bottom">© 2026 shinko-unsou.co.jp All rights reserved.</div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
